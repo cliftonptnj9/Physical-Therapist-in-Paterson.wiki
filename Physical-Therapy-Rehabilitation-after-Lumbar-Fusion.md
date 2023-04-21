@@ -22,7 +22,7 @@ After fusion surgery, patients will suffer greater negative effects from staying
 
 Patients with a history of smoking should strictly refrain from using nicotine postoperatively in addition to the aforementioned activities. Osteoblasts, or bone-growing cells, are destroyed by nicotine, and patients who restart smoking after surgery get significantly worse postoperative outcomes than those who don't use nicotine at all. Smoking has been strongly linked to chronic low back pain, even after a solid fusion has been established. However, it is most important to abstain from nicotine for the first three months following surgery.
 
-**Our Location: **
+Our Location: 
 
 _**[Clifton Physical Therapy](https://www.cliftonptnj.com/)**_
 
